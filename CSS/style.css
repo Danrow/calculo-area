@@ -93,7 +93,7 @@ main {
 .card label {
     display: block;
     margin-bottom: 8px;
-    font-weight: bold; /* negrito */
+    font-weight: bold;
 }
 
 .card input, select {
